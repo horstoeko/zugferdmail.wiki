@@ -17,6 +17,10 @@ public function __construct(): void;
 
 ```
 
+#### Returns
+
+Returns a value of type __void__
+
 ### getIdentifier
 
 #### Summary
@@ -29,6 +33,10 @@ _Returns the account identifier_
 public function getIdentifier(): string;
 
 ```
+
+#### Returns
+
+Returns a value of type __string__
 
 ### setIdentifier
 
@@ -48,6 +56,10 @@ public function setIdentifier(string $identifier = ''): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | identifier | string | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getHost
 
 #### Summary
@@ -60,6 +72,10 @@ _Returns the account's host_
 public function getHost(): string;
 
 ```
+
+#### Returns
+
+Returns a value of type __string__
 
 ### setHost
 
@@ -79,6 +95,10 @@ public function setHost(string $host): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | host | string | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getPort
 
 #### Summary
@@ -91,6 +111,10 @@ _Returns the account's port_
 public function getPort(): int;
 
 ```
+
+#### Returns
+
+Returns a value of type __int__
 
 ### setPort
 
@@ -110,6 +134,10 @@ public function setPort(int $port): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | port | int | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getProtocol
 
 #### Summary
@@ -122,6 +150,10 @@ _Returns the protocol to use_
 public function getProtocol(): string;
 
 ```
+
+#### Returns
+
+Returns a value of type __string__
 
 ### setProtocol
 
@@ -141,6 +173,10 @@ public function setProtocol(string $protocol): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | protocol | string | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getEncryption
 
 #### Summary
@@ -153,6 +189,10 @@ _Returns the encryption to use_
 public function getEncryption(): string|bool;
 
 ```
+
+#### Returns
+
+Returns a value of type __string|bool__
 
 ### setEncryption
 
@@ -172,6 +212,10 @@ public function setEncryption(mixed $encryption): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | encryption | mixed | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getValidateCert
 
 #### Summary
@@ -184,6 +228,10 @@ _Returns true if the SSL certificates should be validated, otherwise fals_
 public function getValidateCert(): bool;
 
 ```
+
+#### Returns
+
+Returns a value of type __bool__
 
 ### setValidateCert
 
@@ -203,6 +251,10 @@ public function setValidateCert(bool $validateCert): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | validateCert | bool | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getUsername
 
 #### Summary
@@ -215,6 +267,10 @@ _Returns the account's username_
 public function getUsername(): string;
 
 ```
+
+#### Returns
+
+Returns a value of type __string__
 
 ### setUsername
 
@@ -234,6 +290,10 @@ public function setUsername(string $username): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | username | string | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getPassword
 
 #### Summary
@@ -246,6 +306,10 @@ _Returns the account's password_
 public function getPassword(): string;
 
 ```
+
+#### Returns
+
+Returns a value of type __string__
 
 ### setPassword
 
@@ -265,6 +329,10 @@ public function setPassword(string $password): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | password | string | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getAuthentication
 
 #### Summary
@@ -277,6 +345,10 @@ _Returns the authentication method_
 public function getAuthentication(): string|null;
 
 ```
+
+#### Returns
+
+Returns a value of type __string|null__
 
 ### setAuthentication
 
@@ -296,6 +368,10 @@ public function setAuthentication(?string $authentication): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | authentication | string | :heavy_check_mark: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getTimeout
 
 #### Summary
@@ -308,6 +384,10 @@ _Returns the account's timeout_
 public function getTimeout(): int;
 
 ```
+
+#### Returns
+
+Returns a value of type __int__
 
 ### setTimeout
 
@@ -327,6 +407,10 @@ public function setTimeout(int $timeout): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | timeout | int | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getFoldersTowatch
 
 #### Summary
@@ -339,6 +423,10 @@ _Returns folders to watch for_
 public function getFoldersTowatch(): array;
 
 ```
+
+#### Returns
+
+Returns a value of type __string[]__
 
 ### setFoldersToWatch
 
@@ -358,6 +446,10 @@ public function setFoldersToWatch(array $folders): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | folders | array | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### addFolderToWatch
 
 #### Summary
@@ -376,6 +468,10 @@ public function addFolderToWatch(string $folderPath): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | folderPath | string | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getMimeTypesToWatch
 
 #### Summary
@@ -388,6 +484,10 @@ _Returns a list of attachment mimetypes to watch_
 public function getMimeTypesToWatch(): array;
 
 ```
+
+#### Returns
+
+Returns a value of type __string[]__
 
 ### setMimeTypesToWatch
 
@@ -407,6 +507,10 @@ public function setMimeTypesToWatch(array $mimeTypesToWatch): \ZugferdMailAccoun
 | :------ | :------ | :-----: | :------
 | mimeTypesToWatch | array | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### addMimeTypeToWatch
 
 #### Summary
@@ -425,6 +529,10 @@ public function addMimeTypeToWatch(string $mimeTypesToWatch): \ZugferdMailAccoun
 | :------ | :------ | :-----: | :------
 | mimeTypesToWatch | string | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getHandlers
 
 #### Summary
@@ -438,6 +546,10 @@ public function getHandlers(): array;
 
 ```
 
+#### Returns
+
+Returns a value of type __\ZugferdMailHandlerAbstract[]__
+
 ### getCallbacks
 
 #### Summary
@@ -450,6 +562,10 @@ _Returns a list of callbacks when a document was found_
 public function getCallbacks(): array;
 
 ```
+
+#### Returns
+
+Returns a value of type __callable[]__
 
 ### setHandlers
 
@@ -469,6 +585,10 @@ public function setHandlers(array $handlers): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | handlers | array | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### setCallbacks
 
 #### Summary
@@ -486,6 +606,10 @@ public function setCallbacks(array $callbacks): \ZugferdMailAccount;
 | Name | Type | Allows Null | Description
 | :------ | :------ | :-----: | :------
 | callbacks | array | :x: |
+
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
 
 ### addHandler
 
@@ -505,6 +629,10 @@ public function addHandler(?horstoeko\zugferdmail\handlers\ZugferdMailHandlerAbs
 | :------ | :------ | :-----: | :------
 | handler | horstoeko\zugferdmail\handlers\ZugferdMailHandlerAbstract | :heavy_check_mark: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### addCallback
 
 #### Summary
@@ -523,6 +651,10 @@ public function addCallback(callable $callback): \ZugferdMailAccount;
 | :------ | :------ | :-----: | :------
 | callback | callable | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getUnseenMessagesOnlyEnabled
 
 #### Summary
@@ -535,6 +667,10 @@ _Returns true if only unssen messages are visible, otherwise false_
 public function getUnseenMessagesOnlyEnabled(): bool;
 
 ```
+
+#### Returns
+
+Returns a value of type __bool__
 
 ### setUnseenMessagesOnlyEnabled
 
@@ -554,6 +690,10 @@ public function setUnseenMessagesOnlyEnabled(bool $unseenMessagesOnly): \Zugferd
 | :------ | :------ | :-----: | :------
 | unseenMessagesOnly | bool | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### activateUnseenMessagesOnly
 
 #### Summary
@@ -566,6 +706,10 @@ _Activate the filtering only of unseen messages_
 public function activateUnseenMessagesOnly(): \ZugferdMailAccount;
 
 ```
+
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
 
 ### deactivateUnseenMessagesOnly
 
@@ -580,6 +724,10 @@ public function deactivateUnseenMessagesOnly(): \ZugferdMailAccount;
 
 ```
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### getAccountDefinition
 
 #### Summary
@@ -592,3 +740,7 @@ _Returns the account definitoon_
 public function getAccountDefinition(): array;
 
 ```
+
+#### Returns
+
+Returns a value of type __array__

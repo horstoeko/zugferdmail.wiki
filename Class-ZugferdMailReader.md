@@ -22,6 +22,10 @@ public function __construct(horstoeko\zugferdmail\config\ZugferdMailConfig $conf
 | :------ | :------ | :-----: | :------
 | config | horstoeko\zugferdmail\config\ZugferdMailConfig | :x: |
 
+#### Returns
+
+Returns a value of type __void__
+
 ### getAllAvailableRootFolders
 
 #### Summary
@@ -34,6 +38,10 @@ _List available folders for each defined account_
 public function getAllAvailableRootFolders(): array;
 
 ```
+
+#### Returns
+
+Returns a value of type __array__
 
 ### checkAllAccounts
 
@@ -48,6 +56,10 @@ public function checkAllAccounts(): \ZugferdMailReader;
 
 ```
 
+#### Returns
+
+Returns a value of type __\ZugferdMailReader__
+
 ### getLogMessagesFromMessageBag
 
 #### Summary
@@ -60,6 +72,10 @@ _Returns an array of all log messages_
 public function getLogMessagesFromMessageBag(): array;
 
 ```
+
+#### Returns
+
+Returns a value of type __array__
 
 ### hasNoLogMessagesInMessageBag
 
@@ -74,6 +90,10 @@ public function hasNoLogMessagesInMessageBag(): bool;
 
 ```
 
+#### Returns
+
+Returns a value of type __bool__
+
 ### hasLogMessagesInMessageBag
 
 #### Summary
@@ -86,6 +106,10 @@ _Returns true if log messages are present otherwise false_
 public function hasLogMessagesInMessageBag(): bool;
 
 ```
+
+#### Returns
+
+Returns a value of type __bool__
 
 ### getLogSecondaryMessagesFromMessageBag
 
@@ -100,6 +124,10 @@ public function getLogSecondaryMessagesFromMessageBag(): array;
 
 ```
 
+#### Returns
+
+Returns a value of type __array__
+
 ### hasNoLogSecondaryMessagesInMessageBag
 
 #### Summary
@@ -112,6 +140,10 @@ _Returns true if __no__ log messages are present otherwise false_
 public function hasNoLogSecondaryMessagesInMessageBag(): bool;
 
 ```
+
+#### Returns
+
+Returns a value of type __bool__
 
 ### hasLogSecondaryMessagesInMessageBag
 
@@ -126,6 +158,10 @@ public function hasLogSecondaryMessagesInMessageBag(): bool;
 
 ```
 
+#### Returns
+
+Returns a value of type __bool__
+
 ### getWarningMessagesFromMessageBag
 
 #### Summary
@@ -138,6 +174,10 @@ _Returns an array of all warning messages_
 public function getWarningMessagesFromMessageBag(): array;
 
 ```
+
+#### Returns
+
+Returns a value of type __array__
 
 ### hasNoWarningMessagesInMessageBag
 
@@ -152,6 +192,10 @@ public function hasNoWarningMessagesInMessageBag(): bool;
 
 ```
 
+#### Returns
+
+Returns a value of type __bool__
+
 ### hasWarningMessagesInMessageBag
 
 #### Summary
@@ -164,6 +208,10 @@ _Returns true if warning messages are present otherwise false_
 public function hasWarningMessagesInMessageBag(): bool;
 
 ```
+
+#### Returns
+
+Returns a value of type __bool__
 
 ### getErrorMessagesFromMessageBag
 
@@ -178,6 +226,10 @@ public function getErrorMessagesFromMessageBag(): array;
 
 ```
 
+#### Returns
+
+Returns a value of type __array__
+
 ### hasNoErrorMessagesInMessageBag
 
 #### Summary
@@ -190,6 +242,10 @@ _Returns true if __no__ error messages are present otherwise false_
 public function hasNoErrorMessagesInMessageBag(): bool;
 
 ```
+
+#### Returns
+
+Returns a value of type __bool__
 
 ### hasErrorMessagesInMessageBag
 
@@ -204,6 +260,10 @@ public function hasErrorMessagesInMessageBag(): bool;
 
 ```
 
+#### Returns
+
+Returns a value of type __bool__
+
 ### getSuccessMessagesFromMessageBag
 
 #### Summary
@@ -216,6 +276,10 @@ _Returns an array of all success messages_
 public function getSuccessMessagesFromMessageBag(): array;
 
 ```
+
+#### Returns
+
+Returns a value of type __array__
 
 ### hasNoSuccessMessagesInMessageBag
 
@@ -230,6 +294,10 @@ public function hasNoSuccessMessagesInMessageBag(): bool;
 
 ```
 
+#### Returns
+
+Returns a value of type __bool__
+
 ### hasSuccessMessagesInMessageBag
 
 #### Summary
@@ -242,6 +310,10 @@ _Returns true if success messages are present otherwise false_
 public function hasSuccessMessagesInMessageBag(): bool;
 
 ```
+
+#### Returns
+
+Returns a value of type __bool__
 
 ### getAllMessagesFromMessageBag
 
@@ -256,6 +328,10 @@ public function getAllMessagesFromMessageBag(): array;
 
 ```
 
+#### Returns
+
+Returns a value of type __array__
+
 ### getHasAnyMessageInMessageBag
 
 #### Summary
@@ -269,6 +345,10 @@ public function getHasAnyMessageInMessageBag(): bool;
 
 ```
 
+#### Returns
+
+Returns a value of type __bool__
+
 ### clearMessageBag
 
 #### Summary
@@ -281,3 +361,7 @@ _Clear the message bag_
 public function clearMessageBag(): static;
 
 ```
+
+#### Returns
+
+Returns a value of type __static__

@@ -17,6 +17,10 @@ public function getDateFormatIdentifier(): string;
 
 ```
 
+#### Returns
+
+Returns a value of type __string__
+
 ### setDateFormatIdentifier
 
 #### Summary
@@ -35,6 +39,10 @@ public function setDateFormatIdentifier(string $dateFormatIdentifier): \ZugferdM
 | :------ | :------ | :-----: | :------
 | dateFormatIdentifier | string | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
+
 ### getMessageKeyIdentifier
 
 #### Summary
@@ -47,6 +55,10 @@ _Get the message key identifier to use_
 public function getMessageKeyIdentifier(): string;
 
 ```
+
+#### Returns
+
+Returns a value of type __string__
 
 ### setMessageKeyIdentifier
 
@@ -66,6 +78,10 @@ public function setMessageKeyIdentifier(string $messageKeyIdentifier): \ZugferdM
 | :------ | :------ | :-----: | :------
 | messageKeyIdentifier | string | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
+
 ### getUblSupportEnabled
 
 #### Summary
@@ -78,6 +94,10 @@ _Returns true if the UBL-Syntax support is enabled_
 public function getUblSupportEnabled(): bool;
 
 ```
+
+#### Returns
+
+Returns a value of type __bool__
 
 ### setUblSupportEnabled
 
@@ -97,6 +117,10 @@ public function setUblSupportEnabled(bool $ublSupportEnabled): \ZugferdMailConfi
 | :------ | :------ | :-----: | :------
 | ublSupportEnabled | bool | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
+
 ### activateUblSupport
 
 #### Summary
@@ -109,6 +133,10 @@ _Activate the UBL-Syntax support_
 public function activateUblSupport(): \ZugferdMailConfig;
 
 ```
+
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
 
 ### deactivateUblSupport
 
@@ -123,6 +151,10 @@ public function deactivateUblSupport(): \ZugferdMailConfig;
 
 ```
 
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
+
 ### getSymfonyValidationEnabled
 
 #### Summary
@@ -135,6 +167,10 @@ _Returns true if the Symfony validation is enabled_
 public function getSymfonyValidationEnabled(): bool;
 
 ```
+
+#### Returns
+
+Returns a value of type __bool__
 
 ### setSymfonyValidationEnabled
 
@@ -154,6 +190,10 @@ public function setSymfonyValidationEnabled(bool $symfonyValidationEnabled): \Zu
 | :------ | :------ | :-----: | :------
 | symfonyValidationEnabled | bool | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
+
 ### activateSymfonyValidation
 
 #### Summary
@@ -166,6 +206,10 @@ _Activate the Symfony validation_
 public function activateSymfonyValidation(): \ZugferdMailConfig;
 
 ```
+
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
 
 ### deactivateSymfonyValidation
 
@@ -180,6 +224,10 @@ public function deactivateSymfonyValidation(): \ZugferdMailConfig;
 
 ```
 
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
+
 ### getXsdValidationEnabled
 
 #### Summary
@@ -192,6 +240,10 @@ _Returns true if the XSD validation is enabled_
 public function getXsdValidationEnabled(): bool;
 
 ```
+
+#### Returns
+
+Returns a value of type __bool__
 
 ### setXsdValidationEnabled
 
@@ -211,6 +263,10 @@ public function setXsdValidationEnabled(bool $xsdValidationEnabled): \ZugferdMai
 | :------ | :------ | :-----: | :------
 | xsdValidationEnabled | bool | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
+
 ### activateXsdValidation
 
 #### Summary
@@ -223,6 +279,10 @@ _Activate the XSD validation_
 public function activateXsdValidation(): \ZugferdMailConfig;
 
 ```
+
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
 
 ### deactivateXsdValidation
 
@@ -237,6 +297,10 @@ public function deactivateXsdValidation(): \ZugferdMailConfig;
 
 ```
 
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
+
 ### getKositValidationEnabled
 
 #### Summary
@@ -249,6 +313,10 @@ _Returns true if the Kosit validation is enabled_
 public function getKositValidationEnabled(): bool;
 
 ```
+
+#### Returns
+
+Returns a value of type __bool__
 
 ### setKositValidationEnabled
 
@@ -268,6 +336,10 @@ public function setKositValidationEnabled(bool $kositValidationEnabled): \Zugfer
 | :------ | :------ | :-----: | :------
 | kositValidationEnabled | bool | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
+
 ### activateKositValidation
 
 #### Summary
@@ -281,6 +353,10 @@ public function activateKositValidation(): \ZugferdMailConfig;
 
 ```
 
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
+
 ### deactivateKositValidation
 
 #### Summary
@@ -293,6 +369,10 @@ _Deactivate the Kosit validation_
 public function deactivateKositValidation(): \ZugferdMailConfig;
 
 ```
+
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
 
 ### addAccount
 
@@ -336,6 +416,10 @@ public function addAccount(
 | foldersToWatch | array | :x: |
 | mimeTypesToWatch | array | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
 ### addAccountObject
 
 #### Summary
@@ -353,6 +437,10 @@ public function addAccountObject(horstoeko\zugferdmail\config\ZugferdMailAccount
 | Name | Type | Allows Null | Description
 | :------ | :------ | :-----: | :------
 | account | horstoeko\zugferdmail\config\ZugferdMailAccount | :x: |
+
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
 
 ### removeAccount
 
@@ -372,6 +460,10 @@ public function removeAccount(string $identifier): \ZugferdMailConfig;
 | :------ | :------ | :-----: | :------
 | identifier | string | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
+
 ### getAccounts
 
 #### Summary
@@ -385,6 +477,10 @@ public function getAccounts(): array;
 
 ```
 
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount[]__
+
 ### makeClientManager
 
 #### Summary
@@ -397,6 +493,10 @@ _Build the client manager_
 public function makeClientManager(): \ClientManager;
 
 ```
+
+#### Returns
+
+Returns a value of type __\ClientManager__
 
 ### loadFromFile <span style="color: white; background-color: blue; padding: 0.2em 0.5em; border-radius: 0.2em; font-size: .8rem">``[static]``</span>
 
@@ -416,6 +516,10 @@ public static function loadFromFile(string $filename): \ZugferdMailConfig;
 | :------ | :------ | :-----: | :------
 | filename | string | :x: |
 
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
+
 ### saveToFile
 
 #### Summary
@@ -433,3 +537,7 @@ public function saveToFile(string $filename): \ZugferdMailConfig;
 | Name | Type | Allows Null | Description
 | :------ | :------ | :-----: | :------
 | filename | string | :x: |
+
+#### Returns
+
+Returns a value of type __\ZugferdMailConfig__
