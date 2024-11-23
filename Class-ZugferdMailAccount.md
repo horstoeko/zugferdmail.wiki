@@ -19,7 +19,6 @@ public function __construct(): void;
 
 #### Returns
 
-Returns a value of type __void__
 
 ### getIdentifier
 
@@ -36,7 +35,6 @@ public function getIdentifier(): string;
 
 #### Returns
 
-Returns a value of type __string__
 
 ### setIdentifier
 
@@ -58,7 +56,6 @@ public function setIdentifier(string $identifier = ''): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getHost
 
@@ -75,7 +72,6 @@ public function getHost(): string;
 
 #### Returns
 
-Returns a value of type __string__
 
 ### setHost
 
@@ -97,7 +93,6 @@ public function setHost(string $host): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getPort
 
@@ -114,7 +109,6 @@ public function getPort(): int;
 
 #### Returns
 
-Returns a value of type __int__
 
 ### setPort
 
@@ -136,7 +130,6 @@ public function setPort(int $port): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getProtocol
 
@@ -153,7 +146,6 @@ public function getProtocol(): string;
 
 #### Returns
 
-Returns a value of type __string__
 
 ### setProtocol
 
@@ -175,7 +167,6 @@ public function setProtocol(string $protocol): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getEncryption
 
@@ -192,7 +183,6 @@ public function getEncryption(): string|bool;
 
 #### Returns
 
-Returns a value of type __string|bool__
 
 ### setEncryption
 
@@ -214,7 +204,6 @@ public function setEncryption(mixed $encryption): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getValidateCert
 
@@ -231,7 +220,6 @@ public function getValidateCert(): bool;
 
 #### Returns
 
-Returns a value of type __bool__
 
 ### setValidateCert
 
@@ -253,7 +241,6 @@ public function setValidateCert(bool $validateCert): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getUsername
 
@@ -270,7 +257,6 @@ public function getUsername(): string;
 
 #### Returns
 
-Returns a value of type __string__
 
 ### setUsername
 
@@ -292,7 +278,6 @@ public function setUsername(string $username): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getPassword
 
@@ -309,7 +294,6 @@ public function getPassword(): string;
 
 #### Returns
 
-Returns a value of type __string__
 
 ### setPassword
 
@@ -331,7 +315,6 @@ public function setPassword(string $password): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getAuthentication
 
@@ -348,7 +331,6 @@ public function getAuthentication(): string|null;
 
 #### Returns
 
-Returns a value of type __string|null__
 
 ### setAuthentication
 
@@ -370,7 +352,6 @@ public function setAuthentication(?string $authentication): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getTimeout
 
@@ -387,7 +368,6 @@ public function getTimeout(): int;
 
 #### Returns
 
-Returns a value of type __int__
 
 ### setTimeout
 
@@ -409,7 +389,6 @@ public function setTimeout(int $timeout): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getFoldersTowatch
 
@@ -426,7 +405,6 @@ public function getFoldersTowatch(): array;
 
 #### Returns
 
-Returns a value of type __string[]__
 
 ### setFoldersToWatch
 
@@ -448,7 +426,6 @@ public function setFoldersToWatch(array $folders): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### addFolderToWatch
 
@@ -470,7 +447,6 @@ public function addFolderToWatch(string $folderPath): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getMimeTypesToWatch
 
@@ -487,7 +463,6 @@ public function getMimeTypesToWatch(): array;
 
 #### Returns
 
-Returns a value of type __string[]__
 
 ### setMimeTypesToWatch
 
@@ -509,7 +484,6 @@ public function setMimeTypesToWatch(array $mimeTypesToWatch): \ZugferdMailAccoun
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### addMimeTypeToWatch
 
@@ -531,7 +505,6 @@ public function addMimeTypeToWatch(string $mimeTypesToWatch): \ZugferdMailAccoun
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getHandlers
 
@@ -548,7 +521,6 @@ public function getHandlers(): array;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailHandlerAbstract[]__
 
 ### getCallbacks
 
@@ -565,7 +537,6 @@ public function getCallbacks(): array;
 
 #### Returns
 
-Returns a value of type __callable[]__
 
 ### setHandlers
 
@@ -587,7 +558,6 @@ public function setHandlers(array $handlers): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### setCallbacks
 
@@ -609,7 +579,6 @@ public function setCallbacks(array $callbacks): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### addHandler
 
@@ -631,7 +600,6 @@ public function addHandler(?horstoeko\zugferdmail\handlers\ZugferdMailHandlerAbs
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### addCallback
 
@@ -653,7 +621,6 @@ public function addCallback(callable $callback): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getUnseenMessagesOnlyEnabled
 
@@ -670,7 +637,6 @@ public function getUnseenMessagesOnlyEnabled(): bool;
 
 #### Returns
 
-Returns a value of type __bool__
 
 ### setUnseenMessagesOnlyEnabled
 
@@ -692,7 +658,6 @@ public function setUnseenMessagesOnlyEnabled(bool $unseenMessagesOnly): \Zugferd
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### activateUnseenMessagesOnly
 
@@ -709,7 +674,6 @@ public function activateUnseenMessagesOnly(): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### deactivateUnseenMessagesOnly
 
@@ -726,7 +690,6 @@ public function deactivateUnseenMessagesOnly(): \ZugferdMailAccount;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailAccount__
 
 ### getAccountDefinition
 
@@ -743,4 +706,3 @@ public function getAccountDefinition(): array;
 
 #### Returns
 
-Returns a value of type __array__

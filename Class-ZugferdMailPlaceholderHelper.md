@@ -24,7 +24,6 @@ public static function fromArray(array $arr): \ZugferdMailPlaceholderHelper;
 
 #### Returns
 
-Returns a value of type __\ZugferdMailPlaceholderHelper__
 
 ### fromZugferdDocumentReader <span style="color: white; background-color: blue; padding: 0.2em 0.5em; border-radius: 0.2em; font-size: .8rem">``[static]``</span>
 
@@ -46,7 +45,6 @@ public static function fromZugferdDocumentReader(horstoeko\zugferd\ZugferdDocume
 
 #### Returns
 
-Returns a value of type __\ZugferdMailPlaceholderHelper__
 
 ### addPlaceholder
 
@@ -69,7 +67,6 @@ public function addPlaceholder(string $placeholderName, mixed $placeHolderValue)
 
 #### Returns
 
-Returns a value of type __\ZugferdMailPlaceholderHelper__
 
 ### parseString
 
@@ -91,4 +88,3 @@ public function parseString(string $subject): string;
 
 #### Returns
 
-Returns a value of type __string__
