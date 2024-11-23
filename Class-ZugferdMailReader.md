@@ -13,7 +13,7 @@ _Constructor_
 #### Signature
 
 ```php
-public function __construct(horstoeko\zugferdmail\config\ZugferdMailConfig $config): \ZugferdMailAccount;
+public function __construct(horstoeko\zugferdmail\config\ZugferdMailConfig $config): void;
 
 ```
 #### Parameters
@@ -31,7 +31,7 @@ _List available folders for each defined account_
 #### Signature
 
 ```php
-public function getAllAvailableRootFolders(): \ZugferdMailAccount;
+public function getAllAvailableRootFolders(): array;
 
 ```
 
@@ -44,7 +44,7 @@ _Check all defined accounts_
 #### Signature
 
 ```php
-public function checkAllAccounts(): \ZugferdMailAccount;
+public function checkAllAccounts(): \ZugferdMailReader;
 
 ```
 
@@ -57,7 +57,7 @@ _Returns an array of all log messages_
 #### Signature
 
 ```php
-public function getLogMessagesFromMessageBag(): \ZugferdMailAccount;
+public function getLogMessagesFromMessageBag(): array;
 
 ```
 
@@ -70,7 +70,7 @@ _Returns true if __no__ log messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoLogMessagesInMessageBag(): \ZugferdMailAccount;
+public function hasNoLogMessagesInMessageBag(): bool;
 
 ```
 
@@ -83,7 +83,7 @@ _Returns true if log messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasLogMessagesInMessageBag(): \ZugferdMailAccount;
+public function hasLogMessagesInMessageBag(): bool;
 
 ```
 
@@ -96,7 +96,7 @@ _Returns an array of all log messages_
 #### Signature
 
 ```php
-public function getLogSecondaryMessagesFromMessageBag(): \ZugferdMailAccount;
+public function getLogSecondaryMessagesFromMessageBag(): array;
 
 ```
 
@@ -109,7 +109,7 @@ _Returns true if __no__ log messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoLogSecondaryMessagesInMessageBag(): \ZugferdMailAccount;
+public function hasNoLogSecondaryMessagesInMessageBag(): bool;
 
 ```
 
@@ -122,7 +122,7 @@ _Returns true if log messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasLogSecondaryMessagesInMessageBag(): \ZugferdMailAccount;
+public function hasLogSecondaryMessagesInMessageBag(): bool;
 
 ```
 
@@ -135,7 +135,7 @@ _Returns an array of all warning messages_
 #### Signature
 
 ```php
-public function getWarningMessagesFromMessageBag(): \ZugferdMailAccount;
+public function getWarningMessagesFromMessageBag(): array;
 
 ```
 
@@ -148,7 +148,7 @@ _Returns true if __no__ warning messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoWarningMessagesInMessageBag(): \ZugferdMailAccount;
+public function hasNoWarningMessagesInMessageBag(): bool;
 
 ```
 
@@ -161,7 +161,7 @@ _Returns true if warning messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasWarningMessagesInMessageBag(): \ZugferdMailAccount;
+public function hasWarningMessagesInMessageBag(): bool;
 
 ```
 
@@ -174,7 +174,7 @@ _Returns an array of all error messages_
 #### Signature
 
 ```php
-public function getErrorMessagesFromMessageBag(): \ZugferdMailAccount;
+public function getErrorMessagesFromMessageBag(): array;
 
 ```
 
@@ -187,7 +187,7 @@ _Returns true if __no__ error messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoErrorMessagesInMessageBag(): \ZugferdMailAccount;
+public function hasNoErrorMessagesInMessageBag(): bool;
 
 ```
 
@@ -200,7 +200,7 @@ _Returns true if error messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasErrorMessagesInMessageBag(): \ZugferdMailAccount;
+public function hasErrorMessagesInMessageBag(): bool;
 
 ```
 
@@ -213,7 +213,7 @@ _Returns an array of all success messages_
 #### Signature
 
 ```php
-public function getSuccessMessagesFromMessageBag(): \ZugferdMailAccount;
+public function getSuccessMessagesFromMessageBag(): array;
 
 ```
 
@@ -226,7 +226,7 @@ _Returns true if __no__ success messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoSuccessMessagesInMessageBag(): \ZugferdMailAccount;
+public function hasNoSuccessMessagesInMessageBag(): bool;
 
 ```
 
@@ -239,7 +239,7 @@ _Returns true if success messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasSuccessMessagesInMessageBag(): \ZugferdMailAccount;
+public function hasSuccessMessagesInMessageBag(): bool;
 
 ```
 
@@ -252,7 +252,7 @@ _Returns all messages from message container_
 #### Signature
 
 ```php
-public function getAllMessagesFromMessageBag(): \ZugferdMailAccount;
+public function getAllMessagesFromMessageBag(): array;
 
 ```
 
@@ -265,7 +265,7 @@ _Returns true if there are any messages in messagebag, otherwise false_
 #### Signature
 
 ```php
-public function getHasAnyMessageInMessageBag(): \ZugferdMailAccount;
+public function getHasAnyMessageInMessageBag(): bool;
 
 ```
 
@@ -278,6 +278,6 @@ _Clear the message bag_
 #### Signature
 
 ```php
-public function clearMessageBag(): \ZugferdMailAccount;
+public function clearMessageBag(): static;
 
 ```

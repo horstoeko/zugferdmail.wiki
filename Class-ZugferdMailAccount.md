@@ -13,7 +13,7 @@ _Constructor_
 #### Signature
 
 ```php
-public function __construct(): \ZugferdMailAccount;
+public function __construct(): void;
 
 ```
 
@@ -26,7 +26,7 @@ _Returns the account identifier_
 #### Signature
 
 ```php
-public function getIdentifier(): \ZugferdMailAccount;
+public function getIdentifier(): string;
 
 ```
 
@@ -57,7 +57,7 @@ _Returns the account's host_
 #### Signature
 
 ```php
-public function getHost(): \ZugferdMailAccount;
+public function getHost(): string;
 
 ```
 
@@ -88,7 +88,7 @@ _Returns the account's port_
 #### Signature
 
 ```php
-public function getPort(): \ZugferdMailAccount;
+public function getPort(): int;
 
 ```
 
@@ -119,7 +119,7 @@ _Returns the protocol to use_
 #### Signature
 
 ```php
-public function getProtocol(): \ZugferdMailAccount;
+public function getProtocol(): string;
 
 ```
 
@@ -150,7 +150,7 @@ _Returns the encryption to use_
 #### Signature
 
 ```php
-public function getEncryption(): \ZugferdMailAccount;
+public function getEncryption(): string|bool;
 
 ```
 
@@ -181,7 +181,7 @@ _Returns true if the SSL certificates should be validated, otherwise fals_
 #### Signature
 
 ```php
-public function getValidateCert(): \ZugferdMailAccount;
+public function getValidateCert(): bool;
 
 ```
 
@@ -212,7 +212,7 @@ _Returns the account's username_
 #### Signature
 
 ```php
-public function getUsername(): \ZugferdMailAccount;
+public function getUsername(): string;
 
 ```
 
@@ -243,7 +243,7 @@ _Returns the account's password_
 #### Signature
 
 ```php
-public function getPassword(): \ZugferdMailAccount;
+public function getPassword(): string;
 
 ```
 
@@ -274,7 +274,7 @@ _Returns the authentication method_
 #### Signature
 
 ```php
-public function getAuthentication(): \ZugferdMailAccount;
+public function getAuthentication(): string|null;
 
 ```
 
@@ -305,7 +305,7 @@ _Returns the account's timeout_
 #### Signature
 
 ```php
-public function getTimeout(): \ZugferdMailAccount;
+public function getTimeout(): int;
 
 ```
 
@@ -336,7 +336,7 @@ _Returns folders to watch for_
 #### Signature
 
 ```php
-public function getFoldersTowatch(): \ZugferdMailAccount;
+public function getFoldersTowatch(): array;
 
 ```
 
@@ -385,7 +385,7 @@ _Returns a list of attachment mimetypes to watch_
 #### Signature
 
 ```php
-public function getMimeTypesToWatch(): \ZugferdMailAccount;
+public function getMimeTypesToWatch(): array;
 
 ```
 
@@ -434,7 +434,7 @@ _Returns a list of handlers when a document was found_
 #### Signature
 
 ```php
-public function getHandlers(): \ZugferdMailAccount;
+public function getHandlers(): array;
 
 ```
 
@@ -447,7 +447,7 @@ _Returns a list of callbacks when a document was found_
 #### Signature
 
 ```php
-public function getCallbacks(): \ZugferdMailAccount;
+public function getCallbacks(): array;
 
 ```
 
@@ -532,7 +532,7 @@ _Returns true if only unssen messages are visible, otherwise false_
 #### Signature
 
 ```php
-public function getUnseenMessagesOnlyEnabled(): \ZugferdMailAccount;
+public function getUnseenMessagesOnlyEnabled(): bool;
 
 ```
 
@@ -589,6 +589,6 @@ _Returns the account definitoon_
 #### Signature
 
 ```php
-public function getAccountDefinition(): \ZugferdMailAccount;
+public function getAccountDefinition(): array;
 
 ```
