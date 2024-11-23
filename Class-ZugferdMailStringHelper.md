@@ -25,3 +25,4 @@ public static function truncateString(string $string, int $maxLength): string;
 
 #### Returns
 
+Returns a value of type __string__

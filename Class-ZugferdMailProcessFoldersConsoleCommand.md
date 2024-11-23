@@ -19,6 +19,7 @@ public static function getDefaultName(): string|null;
 
 #### Returns
 
+Returns a value of type __string|null__
 
 ### getDefaultDescription
 
@@ -30,9 +31,6 @@ public static function getDefaultName(): string|null;
 public function getDefaultDescription(): void;
 
 ```
-
-#### Returns
-
 
 ### __construct
 
@@ -52,9 +50,6 @@ public function __construct(?string $name = null): void;
 | :------ | :------ | :-----: | :------
 | name | string | :heavy_check_mark: | The name of the command; passing null means it must be set in configure()
 
-#### Returns
-
-
 ### ignoreValidationErrors
 
 #### Summary
@@ -69,9 +64,6 @@ _This is mainly useful for the help command._
 public function ignoreValidationErrors(): void;
 
 ```
-
-#### Returns
-
 
 ### setApplication
 
@@ -89,9 +81,6 @@ public function setApplication(?Symfony\Component\Console\Application $applicati
 | :------ | :------ | :-----: | :------
 | application | Symfony\Component\Console\Application | :heavy_check_mark: |
 
-#### Returns
-
-
 ### setHelperSet
 
 #### Summary
@@ -108,9 +97,6 @@ public function setHelperSet(Symfony\Component\Console\Helper\HelperSet $helperS
 | :------ | :------ | :-----: | :------
 | helperSet | Symfony\Component\Console\Helper\HelperSet | :x: |
 
-#### Returns
-
-
 ### getHelperSet
 
 #### Summary
@@ -126,6 +112,7 @@ public function getHelperSet(): \HelperSet|null;
 
 #### Returns
 
+Returns a value of type __\HelperSet|null__
 
 ### getApplication
 
@@ -142,6 +129,7 @@ public function getApplication(): \Application|null;
 
 #### Returns
 
+Returns a value of type __\Application|null__
 
 ### isEnabled
 
@@ -160,6 +148,7 @@ public function isEnabled(): bool;
 
 #### Returns
 
+Returns a value of type __bool__
 
 ### run
 
@@ -187,6 +176,7 @@ public function run(
 
 #### Returns
 
+Returns a value of type __int__
 
 ### complete
 
@@ -210,9 +200,6 @@ public function complete(
 | input | Symfony\Component\Console\Completion\CompletionInput | :x: |
 | suggestions | Symfony\Component\Console\Completion\CompletionSuggestions | :x: |
 
-#### Returns
-
-
 ### setCode
 
 #### Summary
@@ -235,6 +222,7 @@ public function setCode(callable $code): static;
 
 #### Returns
 
+Returns a value of type __$this__
 
 ### mergeApplicationDefinition
 
@@ -256,9 +244,6 @@ public function mergeApplicationDefinition(bool $mergeArgs = true): void;
 | :------ | :------ | :-----: | :------
 | mergeArgs | bool | :x: | Whether to merge or not the Application definition arguments to Command definition arguments
 
-#### Returns
-
-
 ### setDefinition
 
 #### Summary
@@ -279,6 +264,7 @@ public function setDefinition(mixed $definition): static;
 
 #### Returns
 
+Returns a value of type __$this__
 
 ### getDefinition
 
@@ -295,6 +281,7 @@ public function getDefinition(): \InputDefinition;
 
 #### Returns
 
+Returns a value of type __\InputDefinition__
 
 ### getNativeDefinition
 
@@ -313,6 +300,7 @@ public function getNativeDefinition(): \InputDefinition;
 
 #### Returns
 
+Returns a value of type __\InputDefinition__
 
 ### addArgument
 
@@ -337,6 +325,7 @@ public function addArgument(string $name, ?int $mode = null, string $description
 
 #### Returns
 
+Returns a value of type __$this__
 
 ### addOption
 
@@ -368,6 +357,7 @@ public function addOption(
 
 #### Returns
 
+Returns a value of type __$this__
 
 ### setName
 
@@ -391,6 +381,7 @@ public function setName(string $name): static;
 
 #### Returns
 
+Returns a value of type __$this__
 
 ### setProcessTitle
 
@@ -414,6 +405,7 @@ public function setProcessTitle(string $title): static;
 
 #### Returns
 
+Returns a value of type __$this__
 
 ### getName
 
@@ -430,6 +422,7 @@ public function getName(): string|null;
 
 #### Returns
 
+Returns a value of type __string|null__
 
 ### setHidden
 
@@ -451,6 +444,7 @@ public function setHidden(bool $hidden): static;
 
 #### Returns
 
+Returns a value of type __$this__
 
 ### isHidden
 
@@ -467,6 +461,7 @@ public function isHidden(): bool;
 
 #### Returns
 
+Returns a value of type __bool__
 
 ### setDescription
 
@@ -488,6 +483,7 @@ public function setDescription(string $description): static;
 
 #### Returns
 
+Returns a value of type __$this__
 
 ### getDescription
 
@@ -504,6 +500,7 @@ public function getDescription(): string;
 
 #### Returns
 
+Returns a value of type __string__
 
 ### setHelp
 
@@ -525,6 +522,7 @@ public function setHelp(string $help): static;
 
 #### Returns
 
+Returns a value of type __$this__
 
 ### getHelp
 
@@ -541,12 +539,13 @@ public function getHelp(): string;
 
 #### Returns
 
+Returns a value of type __string__
 
 ### getProcessedHelp
 
 #### Summary
 
-
+_Returns the processed help for the command replacing the command.name and<br/>command.full_name patterns with the real values dynamically._
 
 #### Signature
 
@@ -557,6 +556,7 @@ public function getProcessedHelp(): string;
 
 #### Returns
 
+Returns a value of type __string__
 
 ### setAliases
 
@@ -578,6 +578,7 @@ public function setAliases(iterable $aliases): static;
 
 #### Returns
 
+Returns a value of type __$this__
 
 ### getAliases
 
@@ -594,6 +595,7 @@ public function getAliases(): array;
 
 #### Returns
 
+Returns a value of type __array__
 
 ### getSynopsis
 
@@ -615,6 +617,7 @@ public function getSynopsis(bool $short = false): string;
 
 #### Returns
 
+Returns a value of type __string__
 
 ### addUsage
 
@@ -636,6 +639,7 @@ public function addUsage(string $usage): static;
 
 #### Returns
 
+Returns a value of type __$this__
 
 ### getUsages
 
@@ -652,6 +656,7 @@ public function getUsages(): array;
 
 #### Returns
 
+Returns a value of type __array__
 
 ### getHelper
 
@@ -673,6 +678,7 @@ public function getHelper(string $name): mixed;
 
 #### Returns
 
+Returns a value of type __mixed__
 
 ### getLogMessagesFromMessageBag
 
@@ -689,6 +695,7 @@ public function getLogMessagesFromMessageBag(): array;
 
 #### Returns
 
+Returns a value of type __array__
 
 ### hasNoLogMessagesInMessageBag
 
@@ -705,6 +712,7 @@ public function hasNoLogMessagesInMessageBag(): bool;
 
 #### Returns
 
+Returns a value of type __bool__
 
 ### hasLogMessagesInMessageBag
 
@@ -721,6 +729,7 @@ public function hasLogMessagesInMessageBag(): bool;
 
 #### Returns
 
+Returns a value of type __bool__
 
 ### getLogSecondaryMessagesFromMessageBag
 
@@ -737,6 +746,7 @@ public function getLogSecondaryMessagesFromMessageBag(): array;
 
 #### Returns
 
+Returns a value of type __array__
 
 ### hasNoLogSecondaryMessagesInMessageBag
 
@@ -753,6 +763,7 @@ public function hasNoLogSecondaryMessagesInMessageBag(): bool;
 
 #### Returns
 
+Returns a value of type __bool__
 
 ### hasLogSecondaryMessagesInMessageBag
 
@@ -769,6 +780,7 @@ public function hasLogSecondaryMessagesInMessageBag(): bool;
 
 #### Returns
 
+Returns a value of type __bool__
 
 ### getWarningMessagesFromMessageBag
 
@@ -785,6 +797,7 @@ public function getWarningMessagesFromMessageBag(): array;
 
 #### Returns
 
+Returns a value of type __array__
 
 ### hasNoWarningMessagesInMessageBag
 
@@ -801,6 +814,7 @@ public function hasNoWarningMessagesInMessageBag(): bool;
 
 #### Returns
 
+Returns a value of type __bool__
 
 ### hasWarningMessagesInMessageBag
 
@@ -817,6 +831,7 @@ public function hasWarningMessagesInMessageBag(): bool;
 
 #### Returns
 
+Returns a value of type __bool__
 
 ### getErrorMessagesFromMessageBag
 
@@ -833,6 +848,7 @@ public function getErrorMessagesFromMessageBag(): array;
 
 #### Returns
 
+Returns a value of type __array__
 
 ### hasNoErrorMessagesInMessageBag
 
@@ -849,6 +865,7 @@ public function hasNoErrorMessagesInMessageBag(): bool;
 
 #### Returns
 
+Returns a value of type __bool__
 
 ### hasErrorMessagesInMessageBag
 
@@ -865,6 +882,7 @@ public function hasErrorMessagesInMessageBag(): bool;
 
 #### Returns
 
+Returns a value of type __bool__
 
 ### getSuccessMessagesFromMessageBag
 
@@ -881,6 +899,7 @@ public function getSuccessMessagesFromMessageBag(): array;
 
 #### Returns
 
+Returns a value of type __array__
 
 ### hasNoSuccessMessagesInMessageBag
 
@@ -897,6 +916,7 @@ public function hasNoSuccessMessagesInMessageBag(): bool;
 
 #### Returns
 
+Returns a value of type __bool__
 
 ### hasSuccessMessagesInMessageBag
 
@@ -913,6 +933,7 @@ public function hasSuccessMessagesInMessageBag(): bool;
 
 #### Returns
 
+Returns a value of type __bool__
 
 ### getAllMessagesFromMessageBag
 
@@ -929,6 +950,7 @@ public function getAllMessagesFromMessageBag(): array;
 
 #### Returns
 
+Returns a value of type __array__
 
 ### getHasAnyMessageInMessageBag
 
@@ -945,3 +967,4 @@ public function getHasAnyMessageInMessageBag(): bool;
 
 #### Returns
 
+Returns a value of type __bool__
