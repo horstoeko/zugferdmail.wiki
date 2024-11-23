@@ -4,6 +4,7 @@
   - [Frequently used classes](#frequently-used-classes)
   - [Configuration](#configuration)
   - [Helper classes](#helper-classes)
+  - [Console](#console)
 
 ### Frequently used classes
 
@@ -18,3 +19,8 @@
 
 - [ZugferdMailPlaceholderHelper](https://github.com/horstoeko/zugferdmail/wiki/Class-ZugferdMailPlaceholderHelper)
 - [ZugferdMailStringHelper](https://github.com/horstoeko/zugferdmail/wiki/Class-ZugferdMailStringHelper)
+
+### Console
+
+- [ZugferdMailListFoldersConsoleCommand](https://github.com/horstoeko/zugferdmail/wiki/Class-ZugferdMailListFoldersConsoleCommand)
+- [ZugferdMailProcessFoldersConsoleCommand](https://github.com/horstoeko/zugferdmail/wiki/Class-ZugferdMailProcessFoldersConsoleCommand)
