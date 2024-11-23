@@ -13,7 +13,7 @@ _Get the date format to use_
 #### Signature
 
 ```php
-public function getDateFormatIdentifier(): array;
+public function getDateFormatIdentifier(): \ZugferdMailAccount;
 
 ```
 
@@ -26,7 +26,7 @@ _Set the date format to use<br/>Allowed values: "d-M-Y", "d-M-y", "d M y"_
 #### Signature
 
 ```php
-public function setDateFormatIdentifier(string $dateFormatIdentifier): array;
+public function setDateFormatIdentifier(string $dateFormatIdentifier): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -44,7 +44,7 @@ _Get the message key identifier to use_
 #### Signature
 
 ```php
-public function getMessageKeyIdentifier(): array;
+public function getMessageKeyIdentifier(): \ZugferdMailAccount;
 
 ```
 
@@ -57,7 +57,7 @@ _Set the message key identifier to use<br/>Allowed values: "id", "list", "uid"_
 #### Signature
 
 ```php
-public function setMessageKeyIdentifier(string $messageKeyIdentifier): array;
+public function setMessageKeyIdentifier(string $messageKeyIdentifier): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -75,7 +75,7 @@ _Returns true if the UBL-Syntax support is enabled_
 #### Signature
 
 ```php
-public function getUblSupportEnabled(): array;
+public function getUblSupportEnabled(): \ZugferdMailAccount;
 
 ```
 
@@ -88,7 +88,7 @@ _Activate or deactivate support for UBL-Syntax_
 #### Signature
 
 ```php
-public function setUblSupportEnabled(bool $ublSupportEnabled): array;
+public function setUblSupportEnabled(bool $ublSupportEnabled): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -106,7 +106,7 @@ _Activate the UBL-Syntax support_
 #### Signature
 
 ```php
-public function activateUblSupport(): array;
+public function activateUblSupport(): \ZugferdMailAccount;
 
 ```
 
@@ -119,7 +119,7 @@ _Deactivate the UBL-Syntax support_
 #### Signature
 
 ```php
-public function deactivateUblSupport(): array;
+public function deactivateUblSupport(): \ZugferdMailAccount;
 
 ```
 
@@ -132,7 +132,7 @@ _Returns true if the Symfony validation is enabled_
 #### Signature
 
 ```php
-public function getSymfonyValidationEnabled(): array;
+public function getSymfonyValidationEnabled(): \ZugferdMailAccount;
 
 ```
 
@@ -145,7 +145,7 @@ _Activate or deactivate Symfony validation_
 #### Signature
 
 ```php
-public function setSymfonyValidationEnabled(bool $symfonyValidationEnabled): array;
+public function setSymfonyValidationEnabled(bool $symfonyValidationEnabled): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -163,7 +163,7 @@ _Activate the Symfony validation_
 #### Signature
 
 ```php
-public function activateSymfonyValidation(): array;
+public function activateSymfonyValidation(): \ZugferdMailAccount;
 
 ```
 
@@ -176,7 +176,7 @@ _Deactivate the Symfony validation_
 #### Signature
 
 ```php
-public function deactivateSymfonyValidation(): array;
+public function deactivateSymfonyValidation(): \ZugferdMailAccount;
 
 ```
 
@@ -189,7 +189,7 @@ _Returns true if the XSD validation is enabled_
 #### Signature
 
 ```php
-public function getXsdValidationEnabled(): array;
+public function getXsdValidationEnabled(): \ZugferdMailAccount;
 
 ```
 
@@ -202,7 +202,7 @@ _Activate or deactivate XSD validation_
 #### Signature
 
 ```php
-public function setXsdValidationEnabled(bool $xsdValidationEnabled): array;
+public function setXsdValidationEnabled(bool $xsdValidationEnabled): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -220,7 +220,7 @@ _Activate the XSD validation_
 #### Signature
 
 ```php
-public function activateXsdValidation(): array;
+public function activateXsdValidation(): \ZugferdMailAccount;
 
 ```
 
@@ -233,7 +233,7 @@ _Deactivate the XSD validation_
 #### Signature
 
 ```php
-public function deactivateXsdValidation(): array;
+public function deactivateXsdValidation(): \ZugferdMailAccount;
 
 ```
 
@@ -246,7 +246,7 @@ _Returns true if the Kosit validation is enabled_
 #### Signature
 
 ```php
-public function getKositValidationEnabled(): array;
+public function getKositValidationEnabled(): \ZugferdMailAccount;
 
 ```
 
@@ -259,7 +259,7 @@ _Activate or deactivate Kosit validation_
 #### Signature
 
 ```php
-public function setKositValidationEnabled(bool $kositValidationEnabled): array;
+public function setKositValidationEnabled(bool $kositValidationEnabled): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -277,7 +277,7 @@ _Activate the Kosit validation_
 #### Signature
 
 ```php
-public function activateKositValidation(): array;
+public function activateKositValidation(): \ZugferdMailAccount;
 
 ```
 
@@ -290,7 +290,7 @@ _Deactivate the Kosit validation_
 #### Signature
 
 ```php
-public function deactivateKositValidation(): array;
+public function deactivateKositValidation(): \ZugferdMailAccount;
 
 ```
 
@@ -316,7 +316,7 @@ public function addAccount(
   int $timeout = 30,
   array $foldersToWatch = [],
   array $mimeTypesToWatch = []
-): array;
+): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -345,7 +345,7 @@ _Add an mail account object_
 #### Signature
 
 ```php
-public function addAccountObject(horstoeko\zugferdmail\config\ZugferdMailAccount $account): array;
+public function addAccountObject(horstoeko\zugferdmail\config\ZugferdMailAccount $account): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -363,7 +363,7 @@ _Remove an account definition by it's identifier_
 #### Signature
 
 ```php
-public function removeAccount(string $identifier): array;
+public function removeAccount(string $identifier): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -381,7 +381,7 @@ _Get the list of defined accounts_
 #### Signature
 
 ```php
-public function getAccounts(): array;
+public function getAccounts(): \ZugferdMailAccount;
 
 ```
 
@@ -394,7 +394,7 @@ _Build the client manager_
 #### Signature
 
 ```php
-public function makeClientManager(): array;
+public function makeClientManager(): \ZugferdMailAccount;
 
 ```
 
@@ -407,7 +407,7 @@ _Loads a configuration from a file. The file must exist._
 #### Signature
 
 ```php
-public static function loadFromFile(string $filename): array;
+public static function loadFromFile(string $filename): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -425,7 +425,7 @@ _Save the configuration to a file_
 #### Signature
 
 ```php
-public function saveToFile(string $filename): array;
+public function saveToFile(string $filename): \ZugferdMailAccount;
 
 ```
 #### Parameters

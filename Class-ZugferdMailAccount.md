@@ -13,7 +13,7 @@ _Constructor_
 #### Signature
 
 ```php
-public function __construct(): array;
+public function __construct(): \ZugferdMailAccount;
 
 ```
 
@@ -26,7 +26,7 @@ _Returns the account identifier_
 #### Signature
 
 ```php
-public function getIdentifier(): array;
+public function getIdentifier(): \ZugferdMailAccount;
 
 ```
 
@@ -39,7 +39,7 @@ _Sets the account identifier_
 #### Signature
 
 ```php
-public function setIdentifier(string $identifier = ''): array;
+public function setIdentifier(string $identifier = ''): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -57,7 +57,7 @@ _Returns the account's host_
 #### Signature
 
 ```php
-public function getHost(): array;
+public function getHost(): \ZugferdMailAccount;
 
 ```
 
@@ -70,7 +70,7 @@ _Sets the account's host_
 #### Signature
 
 ```php
-public function setHost(string $host): array;
+public function setHost(string $host): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -88,7 +88,7 @@ _Returns the account's port_
 #### Signature
 
 ```php
-public function getPort(): array;
+public function getPort(): \ZugferdMailAccount;
 
 ```
 
@@ -101,7 +101,7 @@ _Sets the account's port_
 #### Signature
 
 ```php
-public function setPort(int $port): array;
+public function setPort(int $port): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -119,7 +119,7 @@ _Returns the protocol to use_
 #### Signature
 
 ```php
-public function getProtocol(): array;
+public function getProtocol(): \ZugferdMailAccount;
 
 ```
 
@@ -132,7 +132,7 @@ _Sets the protocol to use_
 #### Signature
 
 ```php
-public function setProtocol(string $protocol): array;
+public function setProtocol(string $protocol): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -150,7 +150,7 @@ _Returns the encryption to use_
 #### Signature
 
 ```php
-public function getEncryption(): array;
+public function getEncryption(): \ZugferdMailAccount;
 
 ```
 
@@ -163,7 +163,7 @@ _Set the encryption to use_
 #### Signature
 
 ```php
-public function setEncryption(mixed $encryption): array;
+public function setEncryption(mixed $encryption): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -181,7 +181,7 @@ _Returns true if the SSL certificates should be validated, otherwise fals_
 #### Signature
 
 ```php
-public function getValidateCert(): array;
+public function getValidateCert(): \ZugferdMailAccount;
 
 ```
 
@@ -194,7 +194,7 @@ _Set to true if SSL ceritificates should be validates, otherwise to fals_
 #### Signature
 
 ```php
-public function setValidateCert(bool $validateCert): array;
+public function setValidateCert(bool $validateCert): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -212,7 +212,7 @@ _Returns the account's username_
 #### Signature
 
 ```php
-public function getUsername(): array;
+public function getUsername(): \ZugferdMailAccount;
 
 ```
 
@@ -225,7 +225,7 @@ _Sets the accounts user name_
 #### Signature
 
 ```php
-public function setUsername(string $username): array;
+public function setUsername(string $username): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -243,7 +243,7 @@ _Returns the account's password_
 #### Signature
 
 ```php
-public function getPassword(): array;
+public function getPassword(): \ZugferdMailAccount;
 
 ```
 
@@ -256,7 +256,7 @@ _Sets the account's password_
 #### Signature
 
 ```php
-public function setPassword(string $password): array;
+public function setPassword(string $password): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -274,7 +274,7 @@ _Returns the authentication method_
 #### Signature
 
 ```php
-public function getAuthentication(): array;
+public function getAuthentication(): \ZugferdMailAccount;
 
 ```
 
@@ -287,7 +287,7 @@ _Sets the account's authentication methid_
 #### Signature
 
 ```php
-public function setAuthentication(?string $authentication): array;
+public function setAuthentication(?string $authentication): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -305,7 +305,7 @@ _Returns the account's timeout_
 #### Signature
 
 ```php
-public function getTimeout(): array;
+public function getTimeout(): \ZugferdMailAccount;
 
 ```
 
@@ -318,7 +318,7 @@ _Sets the account's timeout_
 #### Signature
 
 ```php
-public function setTimeout(int $timeout): array;
+public function setTimeout(int $timeout): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -336,7 +336,7 @@ _Returns folders to watch for_
 #### Signature
 
 ```php
-public function getFoldersTowatch(): array;
+public function getFoldersTowatch(): \ZugferdMailAccount;
 
 ```
 
@@ -349,7 +349,7 @@ _Sets folders to watch for_
 #### Signature
 
 ```php
-public function setFoldersToWatch(array $folders): array;
+public function setFoldersToWatch(array $folders): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -367,7 +367,7 @@ _Add a folder to watch_
 #### Signature
 
 ```php
-public function addFolderToWatch(string $folderPath): array;
+public function addFolderToWatch(string $folderPath): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -385,7 +385,7 @@ _Returns a list of attachment mimetypes to watch_
 #### Signature
 
 ```php
-public function getMimeTypesToWatch(): array;
+public function getMimeTypesToWatch(): \ZugferdMailAccount;
 
 ```
 
@@ -398,7 +398,7 @@ _Sets a list of attachment mimetypes to watch_
 #### Signature
 
 ```php
-public function setMimeTypesToWatch(array $mimeTypesToWatch): array;
+public function setMimeTypesToWatch(array $mimeTypesToWatch): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -416,7 +416,7 @@ _Add a mimetype to watch_
 #### Signature
 
 ```php
-public function addMimeTypeToWatch(string $mimeTypesToWatch): array;
+public function addMimeTypeToWatch(string $mimeTypesToWatch): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -434,7 +434,7 @@ _Returns a list of handlers when a document was found_
 #### Signature
 
 ```php
-public function getHandlers(): array;
+public function getHandlers(): \ZugferdMailAccount;
 
 ```
 
@@ -447,7 +447,7 @@ _Returns a list of callbacks when a document was found_
 #### Signature
 
 ```php
-public function getCallbacks(): array;
+public function getCallbacks(): \ZugferdMailAccount;
 
 ```
 
@@ -460,7 +460,7 @@ _Sets multiuple handlers to run when a document was found_
 #### Signature
 
 ```php
-public function setHandlers(array $handlers): array;
+public function setHandlers(array $handlers): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -478,7 +478,7 @@ _Sets multiple callbacks to run when a document was found_
 #### Signature
 
 ```php
-public function setCallbacks(array $callbacks): array;
+public function setCallbacks(array $callbacks): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -496,7 +496,7 @@ _Addd a handler to call when a document was found_
 #### Signature
 
 ```php
-public function addHandler(?horstoeko\zugferdmail\handlers\ZugferdMailHandlerAbstract $handler): array;
+public function addHandler(?horstoeko\zugferdmail\handlers\ZugferdMailHandlerAbstract $handler): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -514,7 +514,7 @@ _Add a callback to call when a docuemnt was found_
 #### Signature
 
 ```php
-public function addCallback(callable $callback): array;
+public function addCallback(callable $callback): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -532,7 +532,7 @@ _Returns true if only unssen messages are visible, otherwise false_
 #### Signature
 
 ```php
-public function getUnseenMessagesOnlyEnabled(): array;
+public function getUnseenMessagesOnlyEnabled(): \ZugferdMailAccount;
 
 ```
 
@@ -545,7 +545,7 @@ _Activate or deactivate the filter for only unseen messages_
 #### Signature
 
 ```php
-public function setUnseenMessagesOnlyEnabled(bool $unseenMessagesOnly): array;
+public function setUnseenMessagesOnlyEnabled(bool $unseenMessagesOnly): \ZugferdMailAccount;
 
 ```
 #### Parameters
@@ -563,7 +563,7 @@ _Activate the filtering only of unseen messages_
 #### Signature
 
 ```php
-public function activateUnseenMessagesOnly(): array;
+public function activateUnseenMessagesOnly(): \ZugferdMailAccount;
 
 ```
 
@@ -576,7 +576,7 @@ _Deactivate the filtering only of unseen messages_
 #### Signature
 
 ```php
-public function deactivateUnseenMessagesOnly(): array;
+public function deactivateUnseenMessagesOnly(): \ZugferdMailAccount;
 
 ```
 
@@ -589,6 +589,6 @@ _Returns the account definitoon_
 #### Signature
 
 ```php
-public function getAccountDefinition(): array;
+public function getAccountDefinition(): \ZugferdMailAccount;
 
 ```
