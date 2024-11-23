@@ -13,7 +13,7 @@ _Constructor_
 #### Signature
 
 ```php
-public function __construct(horstoeko\zugferdmail\config\ZugferdMailConfig $config): void;
+public function __construct(horstoeko\zugferdmail\config\ZugferdMailConfig $config): array;
 
 ```
 #### Parameters
@@ -44,7 +44,7 @@ _Check all defined accounts_
 #### Signature
 
 ```php
-public function checkAllAccounts(): \ZugferdMailReader;
+public function checkAllAccounts(): array;
 
 ```
 
@@ -70,7 +70,7 @@ _Returns true if __no__ log messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoLogMessagesInMessageBag(): bool;
+public function hasNoLogMessagesInMessageBag(): array;
 
 ```
 
@@ -83,7 +83,7 @@ _Returns true if log messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasLogMessagesInMessageBag(): bool;
+public function hasLogMessagesInMessageBag(): array;
 
 ```
 
@@ -109,7 +109,7 @@ _Returns true if __no__ log messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoLogSecondaryMessagesInMessageBag(): bool;
+public function hasNoLogSecondaryMessagesInMessageBag(): array;
 
 ```
 
@@ -122,7 +122,7 @@ _Returns true if log messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasLogSecondaryMessagesInMessageBag(): bool;
+public function hasLogSecondaryMessagesInMessageBag(): array;
 
 ```
 
@@ -148,7 +148,7 @@ _Returns true if __no__ warning messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoWarningMessagesInMessageBag(): bool;
+public function hasNoWarningMessagesInMessageBag(): array;
 
 ```
 
@@ -161,7 +161,7 @@ _Returns true if warning messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasWarningMessagesInMessageBag(): bool;
+public function hasWarningMessagesInMessageBag(): array;
 
 ```
 
@@ -187,7 +187,7 @@ _Returns true if __no__ error messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoErrorMessagesInMessageBag(): bool;
+public function hasNoErrorMessagesInMessageBag(): array;
 
 ```
 
@@ -200,7 +200,7 @@ _Returns true if error messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasErrorMessagesInMessageBag(): bool;
+public function hasErrorMessagesInMessageBag(): array;
 
 ```
 
@@ -226,7 +226,7 @@ _Returns true if __no__ success messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoSuccessMessagesInMessageBag(): bool;
+public function hasNoSuccessMessagesInMessageBag(): array;
 
 ```
 
@@ -239,7 +239,7 @@ _Returns true if success messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasSuccessMessagesInMessageBag(): bool;
+public function hasSuccessMessagesInMessageBag(): array;
 
 ```
 
@@ -265,7 +265,7 @@ _Returns true if there are any messages in messagebag, otherwise false_
 #### Signature
 
 ```php
-public function getHasAnyMessageInMessageBag(): bool;
+public function getHasAnyMessageInMessageBag(): array;
 
 ```
 
@@ -278,6 +278,6 @@ _Clear the message bag_
 #### Signature
 
 ```php
-public function clearMessageBag(): static;
+public function clearMessageBag(): array;
 
 ```
