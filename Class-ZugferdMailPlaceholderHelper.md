@@ -13,7 +13,9 @@ _Factory, init mapping table from an array_
 #### Signature
 
 ```php
-public static function fromArray(array $arr): \ZugferdMailPlaceholderHelper;
+public static function fromArray(array $arr): \ZugferdMailPlaceholderHelper
+{
+}
 
 ```
 #### Parameters
@@ -35,7 +37,11 @@ _Factory, init mapping table from ZugferdDocumentReader instance_
 #### Signature
 
 ```php
-public static function fromZugferdDocumentReader(horstoeko\zugferd\ZugferdDocumentReader $document): \ZugferdMailPlaceholderHelper;
+public static function fromZugferdDocumentReader(
+  horstoeko\zugferd\ZugferdDocumentReader $document,
+): \ZugferdMailPlaceholderHelper
+{
+}
 
 ```
 #### Parameters
@@ -57,7 +63,9 @@ _Add a placeholder with it's value to internal mapping table_
 #### Signature
 
 ```php
-public function addPlaceholder(string $placeholderName, mixed $placeHolderValue): \ZugferdMailPlaceholderHelper;
+public function addPlaceholder(string $placeholderName, mixed $placeHolderValue): \ZugferdMailPlaceholderHelper
+{
+}
 
 ```
 #### Parameters
@@ -80,7 +88,9 @@ _Parses placeholders in $subject by the internal mapping table_
 #### Signature
 
 ```php
-public function parseString(string $subject): string;
+public function parseString(string $subject): string
+{
+}
 
 ```
 #### Parameters

@@ -13,7 +13,9 @@ _Truncate a string if longer than $maxLength and add ellipsis_
 #### Signature
 
 ```php
-public static function truncateString(string $string, int $maxLength): string;
+public static function truncateString(string $string, int $maxLength): string
+{
+}
 
 ```
 #### Parameters

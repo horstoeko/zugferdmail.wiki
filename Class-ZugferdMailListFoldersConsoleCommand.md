@@ -4,22 +4,18 @@ Class representing a console command for listing folders in an email account
 
 ## Methods
 
-### getDefaultName <span style="color: white; background-color: blue; padding: 0.2em 0.5em; border-radius: 0.2em; font-size: .8rem">``[static]``</span>
+### getDefaultName
 
 #### Summary
-
-_No summary available._
 
 #### Signature
 
 ```php
-public static function getDefaultName(): string|null;
+public function getDefaultName(): void
+{
+}
 
 ```
-
-#### Returns
-
-Returns a value of type __string|null__
 
 ### getDefaultDescription
 
@@ -28,7 +24,9 @@ Returns a value of type __string|null__
 #### Signature
 
 ```php
-public function getDefaultDescription(): void;
+public function getDefaultDescription(): void
+{
+}
 
 ```
 
@@ -41,7 +39,9 @@ _No summary available._
 #### Signature
 
 ```php
-public function __construct(?string $name = null): void;
+public function __construct(?string $name = null): void
+{
+}
 
 ```
 #### Parameters
@@ -61,7 +61,9 @@ _This is mainly useful for the help command._
 #### Signature
 
 ```php
-public function ignoreValidationErrors(): void;
+public function ignoreValidationErrors(): void
+{
+}
 
 ```
 
@@ -72,7 +74,9 @@ public function ignoreValidationErrors(): void;
 #### Signature
 
 ```php
-public function setApplication(?Symfony\Component\Console\Application $application = null): void;
+public function setApplication(?Symfony\Component\Console\Application $application): void
+{
+}
 
 ```
 #### Parameters
@@ -88,7 +92,9 @@ public function setApplication(?Symfony\Component\Console\Application $applicati
 #### Signature
 
 ```php
-public function setHelperSet(Symfony\Component\Console\Helper\HelperSet $helperSet): void;
+public function setHelperSet(Symfony\Component\Console\Helper\HelperSet $helperSet): void
+{
+}
 
 ```
 #### Parameters
@@ -106,13 +112,11 @@ _Gets the helper set._
 #### Signature
 
 ```php
-public function getHelperSet(): \HelperSet|null;
+public function getHelperSet(): void
+{
+}
 
 ```
-
-#### Returns
-
-Returns a value of type __\HelperSet|null__
 
 ### getApplication
 
@@ -123,13 +127,11 @@ _Gets the application instance for this command._
 #### Signature
 
 ```php
-public function getApplication(): \Application|null;
+public function getApplication(): void
+{
+}
 
 ```
-
-#### Returns
-
-Returns a value of type __\Application|null__
 
 ### isEnabled
 
@@ -142,13 +144,11 @@ _Override this to check for x or y and return false if the command cannot<br/>ru
 #### Signature
 
 ```php
-public function isEnabled(): bool;
+public function isEnabled(): void
+{
+}
 
 ```
-
-#### Returns
-
-Returns a value of type __bool__
 
 ### run
 
@@ -163,8 +163,10 @@ _The code to execute is either defined directly with the<br/>setCode() method or
 ```php
 public function run(
   Symfony\Component\Console\Input\InputInterface $input,
-  Symfony\Component\Console\Output\OutputInterface $output
-): int;
+  Symfony\Component\Console\Output\OutputInterface $output,
+): int
+{
+}
 
 ```
 #### Parameters
@@ -182,15 +184,17 @@ Returns a value of type __int__
 
 #### Summary
 
-_Adds suggestions to $suggestions for the current completion input (e.g. option or argument)._
+_Supplies suggestions when resolving possible completion options for input (e.g. option or argument)._
 
 #### Signature
 
 ```php
 public function complete(
   Symfony\Component\Console\Completion\CompletionInput $input,
-  Symfony\Component\Console\Completion\CompletionSuggestions $suggestions
-): void;
+  Symfony\Component\Console\Completion\CompletionSuggestions $suggestions,
+): void
+{
+}
 
 ```
 #### Parameters
@@ -211,7 +215,9 @@ _If this method is used, it overrides the code defined<br/>in the execute() meth
 #### Signature
 
 ```php
-public function setCode(callable $code): static;
+public function setCode(callable $code): static
+{
+}
 
 ```
 #### Parameters
@@ -235,7 +241,9 @@ _This method is not part of public API and should not be used directly._
 #### Signature
 
 ```php
-public function mergeApplicationDefinition(bool $mergeArgs = true): void;
+public function mergeApplicationDefinition(bool $mergeArgs = true): void
+{
+}
 
 ```
 #### Parameters
@@ -253,14 +261,16 @@ _Sets an array of argument and option instances._
 #### Signature
 
 ```php
-public function setDefinition(mixed $definition): static;
+public function setDefinition(Symfony\Component\Console\Input\InputDefinition|array $definition): static
+{
+}
 
 ```
 #### Parameters
 
 | Name | Type | Allows Null | Description
 | :------ | :------ | :-----: | :------
-| definition | mixed | :x: | An array of argument and option instances or a definition instance
+| definition | Symfony\Component\Console\Input\InputDefinition|array | :x: |
 
 #### Returns
 
@@ -275,13 +285,11 @@ _Gets the InputDefinition attached to this Command._
 #### Signature
 
 ```php
-public function getDefinition(): \InputDefinition;
+public function getDefinition(): void
+{
+}
 
 ```
-
-#### Returns
-
-Returns a value of type __\InputDefinition__
 
 ### getNativeDefinition
 
@@ -294,13 +302,11 @@ _Can be overridden to provide the original command representation when it would 
 #### Signature
 
 ```php
-public function getNativeDefinition(): \InputDefinition;
+public function getNativeDefinition(): void
+{
+}
 
 ```
-
-#### Returns
-
-Returns a value of type __\InputDefinition__
 
 ### addArgument
 
@@ -311,7 +317,15 @@ _Adds an argument._
 #### Signature
 
 ```php
-public function addArgument(string $name, ?int $mode = null, string $description = '', mixed $default = null): static;
+public function addArgument(
+  string $name,
+  ?int $mode = null,
+  string $description = '',
+  mixed $default = null,
+  Closure|array $suggestedValues = [],
+): static
+{
+}
 
 ```
 #### Parameters
@@ -321,7 +335,8 @@ public function addArgument(string $name, ?int $mode = null, string $description
 | name | string | :x: |
 | mode | int | :heavy_check_mark: | The argument mode: InputArgument::REQUIRED or InputArgument::OPTIONAL
 | description | string | :x: |
-| default | mixed | :x: | The default value (for InputArgument::OPTIONAL mode only)
+| default | mixed | :heavy_check_mark: | The default value (for InputArgument::OPTIONAL mode only)
+| suggestedValues | Closure|array | :x: | The values used for input completion
 
 #### Returns
 
@@ -338,11 +353,14 @@ _Adds an option._
 ```php
 public function addOption(
   string $name,
-  mixed $shortcut = null,
+  array|string|null $shortcut = null,
   ?int $mode = null,
   string $description = '',
-  mixed $default = null
-): static;
+  mixed $default = null,
+  Closure|array $suggestedValues = [],
+): static
+{
+}
 
 ```
 #### Parameters
@@ -350,10 +368,11 @@ public function addOption(
 | Name | Type | Allows Null | Description
 | :------ | :------ | :-----: | :------
 | name | string | :x: |
-| shortcut | mixed | :x: | The shortcuts, can be null, a string of shortcuts delimited by | or an array of shortcuts
+| shortcut | array|string|null | :heavy_check_mark: | The shortcuts, can be null, a string of shortcuts delimited by | or an array of shortcuts
 | mode | int | :heavy_check_mark: | The option mode: One of the InputOption::VALUE_* constants
 | description | string | :x: |
-| default | mixed | :x: | The default value (must be null for InputOption::VALUE_NONE)
+| default | mixed | :heavy_check_mark: | The default value (must be null for InputOption::VALUE_NONE)
+| suggestedValues | Closure|array | :x: | The values used for input completion
 
 #### Returns
 
@@ -370,7 +389,9 @@ _This method can set both the namespace and the name if<br/>you separate them by
 #### Signature
 
 ```php
-public function setName(string $name): static;
+public function setName(string $name): static
+{
+}
 
 ```
 #### Parameters
@@ -394,7 +415,9 @@ _This feature should be used only when creating a long process command,<br/>like
 #### Signature
 
 ```php
-public function setProcessTitle(string $title): static;
+public function setProcessTitle(string $title): static
+{
+}
 
 ```
 #### Parameters
@@ -416,13 +439,11 @@ _Returns the command name._
 #### Signature
 
 ```php
-public function getName(): string|null;
+public function getName(): void
+{
+}
 
 ```
-
-#### Returns
-
-Returns a value of type __string|null__
 
 ### setHidden
 
@@ -433,14 +454,16 @@ _No summary available._
 #### Signature
 
 ```php
-public function setHidden(bool $hidden): static;
+public function setHidden(bool $hidden = true): static
+{
+}
 
 ```
 #### Parameters
 
 | Name | Type | Allows Null | Description
 | :------ | :------ | :-----: | :------
-| hidden | bool | :x: | Whether or not the command should be hidden from the list of commands<br/>The default value will be true in Symfony 6.0
+| hidden | bool | :x: | Whether or not the command should be hidden from the list of commands
 
 #### Returns
 
@@ -455,7 +478,9 @@ _No summary available._
 #### Signature
 
 ```php
-public function isHidden(): bool;
+public function isHidden(): bool
+{
+}
 
 ```
 
@@ -472,7 +497,9 @@ _Sets the description for the command._
 #### Signature
 
 ```php
-public function setDescription(string $description): static;
+public function setDescription(string $description): static
+{
+}
 
 ```
 #### Parameters
@@ -494,13 +521,11 @@ _Returns the description for the command._
 #### Signature
 
 ```php
-public function getDescription(): string;
+public function getDescription(): void
+{
+}
 
 ```
-
-#### Returns
-
-Returns a value of type __string__
 
 ### setHelp
 
@@ -511,7 +536,9 @@ _Sets the help for the command._
 #### Signature
 
 ```php
-public function setHelp(string $help): static;
+public function setHelp(string $help): static
+{
+}
 
 ```
 #### Parameters
@@ -533,13 +560,11 @@ _Returns the help for the command._
 #### Signature
 
 ```php
-public function getHelp(): string;
+public function getHelp(): void
+{
+}
 
 ```
-
-#### Returns
-
-Returns a value of type __string__
 
 ### getProcessedHelp
 
@@ -550,13 +575,11 @@ _Returns the processed help for the command replacing the command.name and<br/>c
 #### Signature
 
 ```php
-public function getProcessedHelp(): string;
+public function getProcessedHelp(): void
+{
+}
 
 ```
-
-#### Returns
-
-Returns a value of type __string__
 
 ### setAliases
 
@@ -567,7 +590,9 @@ _Sets the aliases for the command._
 #### Signature
 
 ```php
-public function setAliases(iterable $aliases): static;
+public function setAliases(iterable $aliases): static
+{
+}
 
 ```
 #### Parameters
@@ -589,13 +614,11 @@ _Returns the aliases for the command._
 #### Signature
 
 ```php
-public function getAliases(): array;
+public function getAliases(): void
+{
+}
 
 ```
-
-#### Returns
-
-Returns a value of type __array__
 
 ### getSynopsis
 
@@ -606,7 +629,9 @@ _Returns the synopsis for the command._
 #### Signature
 
 ```php
-public function getSynopsis(bool $short = false): string;
+public function getSynopsis(bool $short = false): void
+{
+}
 
 ```
 #### Parameters
@@ -614,10 +639,6 @@ public function getSynopsis(bool $short = false): string;
 | Name | Type | Allows Null | Description
 | :------ | :------ | :-----: | :------
 | short | bool | :x: | Whether to show the short version of the synopsis (with options folded) or not
-
-#### Returns
-
-Returns a value of type __string__
 
 ### addUsage
 
@@ -628,7 +649,9 @@ _Add a command usage example, it'll be prefixed with the command name._
 #### Signature
 
 ```php
-public function addUsage(string $usage): static;
+public function addUsage(string $usage): static
+{
+}
 
 ```
 #### Parameters
@@ -650,13 +673,11 @@ _Returns alternative usages of the command._
 #### Signature
 
 ```php
-public function getUsages(): array;
+public function getUsages(): void
+{
+}
 
 ```
-
-#### Returns
-
-Returns a value of type __array__
 
 ### getHelper
 
@@ -667,7 +688,9 @@ _Gets a helper instance by name._
 #### Signature
 
 ```php
-public function getHelper(string $name): mixed;
+public function getHelper(string $name): void
+{
+}
 
 ```
 #### Parameters
@@ -675,10 +698,6 @@ public function getHelper(string $name): mixed;
 | Name | Type | Allows Null | Description
 | :------ | :------ | :-----: | :------
 | name | string | :x: |
-
-#### Returns
-
-Returns a value of type __mixed__
 
 ### getLogMessagesFromMessageBag
 
@@ -689,7 +708,9 @@ _Returns an array of all log messages_
 #### Signature
 
 ```php
-public function getLogMessagesFromMessageBag(): array;
+public function getLogMessagesFromMessageBag(): array
+{
+}
 
 ```
 
@@ -706,7 +727,9 @@ _Returns true if __no__ log messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoLogMessagesInMessageBag(): bool;
+public function hasNoLogMessagesInMessageBag(): bool
+{
+}
 
 ```
 
@@ -723,7 +746,9 @@ _Returns true if log messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasLogMessagesInMessageBag(): bool;
+public function hasLogMessagesInMessageBag(): bool
+{
+}
 
 ```
 
@@ -740,7 +765,9 @@ _Returns an array of all log messages_
 #### Signature
 
 ```php
-public function getLogSecondaryMessagesFromMessageBag(): array;
+public function getLogSecondaryMessagesFromMessageBag(): array
+{
+}
 
 ```
 
@@ -757,7 +784,9 @@ _Returns true if __no__ log messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoLogSecondaryMessagesInMessageBag(): bool;
+public function hasNoLogSecondaryMessagesInMessageBag(): bool
+{
+}
 
 ```
 
@@ -774,7 +803,9 @@ _Returns true if log messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasLogSecondaryMessagesInMessageBag(): bool;
+public function hasLogSecondaryMessagesInMessageBag(): bool
+{
+}
 
 ```
 
@@ -791,7 +822,9 @@ _Returns an array of all warning messages_
 #### Signature
 
 ```php
-public function getWarningMessagesFromMessageBag(): array;
+public function getWarningMessagesFromMessageBag(): array
+{
+}
 
 ```
 
@@ -808,7 +841,9 @@ _Returns true if __no__ warning messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoWarningMessagesInMessageBag(): bool;
+public function hasNoWarningMessagesInMessageBag(): bool
+{
+}
 
 ```
 
@@ -825,7 +860,9 @@ _Returns true if warning messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasWarningMessagesInMessageBag(): bool;
+public function hasWarningMessagesInMessageBag(): bool
+{
+}
 
 ```
 
@@ -842,7 +879,9 @@ _Returns an array of all error messages_
 #### Signature
 
 ```php
-public function getErrorMessagesFromMessageBag(): array;
+public function getErrorMessagesFromMessageBag(): array
+{
+}
 
 ```
 
@@ -859,7 +898,9 @@ _Returns true if __no__ error messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoErrorMessagesInMessageBag(): bool;
+public function hasNoErrorMessagesInMessageBag(): bool
+{
+}
 
 ```
 
@@ -876,7 +917,9 @@ _Returns true if error messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasErrorMessagesInMessageBag(): bool;
+public function hasErrorMessagesInMessageBag(): bool
+{
+}
 
 ```
 
@@ -893,7 +936,9 @@ _Returns an array of all success messages_
 #### Signature
 
 ```php
-public function getSuccessMessagesFromMessageBag(): array;
+public function getSuccessMessagesFromMessageBag(): array
+{
+}
 
 ```
 
@@ -910,7 +955,9 @@ _Returns true if __no__ success messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasNoSuccessMessagesInMessageBag(): bool;
+public function hasNoSuccessMessagesInMessageBag(): bool
+{
+}
 
 ```
 
@@ -927,7 +974,9 @@ _Returns true if success messages are present otherwise false_
 #### Signature
 
 ```php
-public function hasSuccessMessagesInMessageBag(): bool;
+public function hasSuccessMessagesInMessageBag(): bool
+{
+}
 
 ```
 
@@ -944,7 +993,9 @@ _Returns all messages from message container_
 #### Signature
 
 ```php
-public function getAllMessagesFromMessageBag(): array;
+public function getAllMessagesFromMessageBag(): array
+{
+}
 
 ```
 
@@ -961,7 +1012,9 @@ _Returns true if there are any messages in messagebag, otherwise false_
 #### Signature
 
 ```php
-public function getHasAnyMessageInMessageBag(): bool;
+public function getHasAnyMessageInMessageBag(): bool
+{
+}
 
 ```
 
