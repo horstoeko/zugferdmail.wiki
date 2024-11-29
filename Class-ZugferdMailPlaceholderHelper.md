@@ -37,9 +37,7 @@ _Factory, init mapping table from ZugferdDocumentReader instance_
 #### Signature
 
 ```php
-public static function fromZugferdDocumentReader(
-  horstoeko\zugferd\ZugferdDocumentReader $document,
-): \ZugferdMailPlaceholderHelper
+public static function fromZugferdDocumentReader(horstoeko\zugferd\ZugferdDocumentReader $document): \ZugferdMailPlaceholderHelper
 {
 }
 
