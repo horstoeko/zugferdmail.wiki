@@ -435,8 +435,9 @@ public function addAccount(
   ?string $authentication = null,
   int $timeout = 30,
   array $foldersToWatch = [],
-  array $mimeTypesToWatch = []
-): \ZugferdMailAccount {
+  array $mimeTypesToWatch = [],
+): \ZugferdMailAccount
+{
 }
 
 ```
