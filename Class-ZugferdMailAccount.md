@@ -621,6 +621,44 @@ public function getCallbacks(): array
 
 Returns a value of type __callable[]__
 
+### getHandlersNoDocumentFound
+
+#### Summary
+
+_Returns a list of handlers which are called in case when no documents were found_
+
+#### Signature
+
+```php
+public function getHandlersNoDocumentFound(): array
+{
+}
+
+```
+
+#### Returns
+
+Returns a value of type __\ZugferdMailHandlerAbstract[]__
+
+### getCallbacksNoDocumentFound
+
+#### Summary
+
+_Returns a list of callbacks which are called in case when no documents were found_
+
+#### Signature
+
+```php
+public function getCallbacksNoDocumentFound(): array
+{
+}
+
+```
+
+#### Returns
+
+Returns a value of type __callable[]__
+
 ### setHandlers
 
 #### Summary
@@ -703,6 +741,104 @@ _Add a callback to call when a docuemnt was found_
 
 ```php
 public function addCallback(callable $callback): \ZugferdMailAccount
+{
+}
+
+```
+#### Parameters
+
+| Name | Type | Allows Null | Description
+| :------ | :------ | :-----: | :------
+| callback | callable | :x: |
+
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
+### setHandlersNoDocumentFound
+
+#### Summary
+
+_Sets multiuple handlers which are called in the case when no documents were found_
+
+#### Signature
+
+```php
+public function setHandlersNoDocumentFound(array $handlers): \ZugferdMailAccount
+{
+}
+
+```
+#### Parameters
+
+| Name | Type | Allows Null | Description
+| :------ | :------ | :-----: | :------
+| handlers | array | :x: |
+
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
+### setCallbacksNoDocumentFound
+
+#### Summary
+
+_Sets multiple callbacks which are called in the case when no documents were found_
+
+#### Signature
+
+```php
+public function setCallbacksNoDocumentFound(array $callbacks): \ZugferdMailAccount
+{
+}
+
+```
+#### Parameters
+
+| Name | Type | Allows Null | Description
+| :------ | :------ | :-----: | :------
+| callbacks | array | :x: |
+
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
+### addHandlerNoDocumentFound
+
+#### Summary
+
+_Addd a handler to call in the case when no documents were found_
+
+#### Signature
+
+```php
+public function addHandlerNoDocumentFound(
+  ?horstoeko\zugferdmail\handlers\ZugferdMailHandlerAbstract $handler,
+): \ZugferdMailAccount
+{
+}
+
+```
+#### Parameters
+
+| Name | Type | Allows Null | Description
+| :------ | :------ | :-----: | :------
+| handler | horstoeko\zugferdmail\handlers\ZugferdMailHandlerAbstract | :heavy_check_mark: |
+
+#### Returns
+
+Returns a value of type __\ZugferdMailAccount__
+
+### addCallbackNoDocumentFound
+
+#### Summary
+
+_Add a callback to call in the case when no documents were found_
+
+#### Signature
+
+```php
+public function addCallbackNoDocumentFound(callable $callback): \ZugferdMailAccount
 {
 }
 
